@@ -1,16 +1,6 @@
-# C Programming
+# C Programming Practice
 
-This repository contains my C programming practice, college assignments, and problem-solving exercises completed during my B.Tech CSE journey at GNIOT.
+My 1st-year B.Tech C programming practice programs organized by topic.
 
 ## Topics
-- Hello World
-- Variables & Data Types
-- Operators
-- Input/Output
-- Conditional Statements
-- Loops
-- Functions
-- Arrays
-- Pointers
-- Strings
-- Structures
+- `01-basics-and-math/` — Basic I/O, arithmetic, geometry, temperature conversion, interest, and variable swapping
